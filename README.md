@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDA0dmNqMWE2b290MzFvc2JudXQ0NTA5d3ZoanhiMWEwaDloM2d0YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9zExs2Q2h1EHfE4P6G/giphy.gif" width="100%" alt="Dion Prayoga — GitHub Profile Banner" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDA0dmNqMWE2b290MzFvc2JudXQ0NTA5d3ZoanhiMWEwaDloM2d0YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9zExs2Q2h1EHfE4P6G/giphy.gif](https://media.gifdb.com/cyberpunk-2077-video-game-night-gcgwmveifojo57ag.gif" width="100%" alt="Dion Prayoga — GitHub Profile Banner" />
 </p>
 
 # Hi, I'm Dion Prayoga! 👋
