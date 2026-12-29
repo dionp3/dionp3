@@ -4,7 +4,7 @@
 
 I'm an Informatics graduate from Institut Teknologi Kalimantan with a strong interest in technology, innovation, and creative exploration.
 
-My interests span software engineering, web development, mobile development, machine learning, data analytics, computer networking, and the Internet of Things (IoT). I also enjoy exploring the creative side of technology through photography, videography, graphic design, and digital content creation.
+My interests span software engineering, web development, mobile development, AI, machine learning, data analytics, computer networking, and the Internet of Things (IoT). I also enjoy exploring the creative side of technology through photography, videography, graphic design, and digital content creation.
 
 - 🎓 Bachelor's Degree in Informatics — GPA 3.64 (Cumlaude)
 - 💻 Experienced in Software engineering, Web development, Mobile development.
