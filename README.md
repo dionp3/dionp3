@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDA0dmNqMWE2b290MzFvc2JudXQ0NTA5d3ZoanhiMWEwaDloM2d0YSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9zExs2Q2h1EHfE4P6G/giphy.gif" width="100%" alt="Dion Prayoga — GitHub Profile Banner" />
+</p>
+
 # Hi, I'm Dion Prayoga! 👋
 
 **Informatics Graduate | IT & Creative Enthusiast**
@@ -13,6 +17,8 @@ My interests span software engineering, web development, mobile development, mac
 - 🎨 Enjoy creating visual content and exploring creative ideas.
 
 I'm passionate about continuous learning, embracing new challenges, and exploring opportunities to grow, collaborate, and develop innovative solutions that create a meaningful impact through technology and creativity.
+
+Feel free to connect, reach out, or simply send me a message. Thank you!
 
 ## 🤝 Connect With Me
 
@@ -35,6 +41,9 @@ I'm passionate about continuous learning, embracing new challenges, and explorin
   </a>
   <a href="https://youtube.com/@dionp3" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="mailto:dionp3.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
