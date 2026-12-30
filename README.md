@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajBjMHdpN3BudHY1aGtpdTg4cnhxcmxjbGU5OXd4aG9pYm52OTZxZyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/sk6yL9EGVeAcE/giphy.gif" width="100%" alt="Dion Prayoga — GitHub Profile Banner" />
+</p>
+
 # Hi, I'm Dion Prayoga! 👋
 
 **Informatics Graduate | IT & Creative Enthusiast**
