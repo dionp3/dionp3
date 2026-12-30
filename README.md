@@ -47,7 +47,6 @@ Feel free to connect, reach out, or simply send me a message. Thank you!
 <p align="center">
   <img
     src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnZudHNtcnZ1dXN1c2RiZmN4czgxZmRrcWtzcGZzY3p3NXZqaHI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/P8ef3Dkynk0xLx1h1T/giphy.gif"
-    width="300"
     alt="Dion Prayoga — GitHub Profile Banner"
   />
 </p>
