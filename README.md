@@ -26,9 +26,6 @@ Feel free to connect, reach out, or simply send me a message. Thank you!
 </p>
 
 <p align="center">
-  <a href="https://github.com/dionp3" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
   <a href="https://linkedin.com/in/dionp3" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
