@@ -41,13 +41,13 @@ Feel free to connect, reach out, or simply send me a message. Thank you!
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajBjMHdpN3BudHY1aGtpdTg4cnhxcmxjbGU5OXd4aG9pYm52OTZxZyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/sk6yL9EGVeAcE/giphy.gif" width="80%" alt="Dion Prayoga — GitHub Profile Banner" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajBjMHdpN3BudHY1aGtpdTg4cnhxcmxjbGU5OXd4aG9pYm52OTZxZyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/sk6yL9EGVeAcE/giphy.gif" width="%" alt="Dion Prayoga — GitHub Profile Banner" />
 </p>
 
 <p align="center">
   <img
     src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnZudHNtcnZ1dXN1c2RiZmN4czgxZmRrcWtzcGZzY3p3NXZqaHI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/P8ef3Dkynk0xLx1h1T/giphy.gif"
-    width="400"
+    width="300"
     alt="Dion Prayoga — GitHub Profile Banner"
   />
 </p>
