@@ -19,24 +19,24 @@ Feel free to connect, reach out, or simply send me a message. Thank you!
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://dionp3dev.vercel.app" target="_blank">
+  <a href="https://dionp3dev.vercel.app" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/VISIT%20MY%20PERSONAL%20WEB%20PORTFOLIO-FFFFFF?style=for-the-badge&logo=firefox&logoColor=000000&labelColor=FFFFFF" alt="Visit My Personal Web Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=dionp3&label=PROFILE%20VIEWS&color=0A66C2&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/dionp3" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://linkedin.com/in/dionp3" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/dionp3" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <a href="https://instagram.com/dionp3" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://youtube.com/@dionp3" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <a href="https://youtube.com/@dionp3" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <a href="mailto:dionp3.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
