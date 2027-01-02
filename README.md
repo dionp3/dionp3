@@ -19,7 +19,7 @@ Feel free to connect, reach out, or simply send me a message. Thank you!
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://dionp3.dev" target="_blank">
+  <a href="https://dionp3dev.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/VISIT%20MY%20PERSONAL%20WEB%20PORTFOLIO-FFFFFF?style=for-the-badge&logo=firefox&logoColor=000000&labelColor=FFFFFF" alt="Visit My Personal Web Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=dionp3&label=PROFILE%20VIEWS&color=0A66C2&style=for-the-badge" alt="Profile Views" />
